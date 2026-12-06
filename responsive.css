@@ -1,0 +1,677 @@
+/* ============================================================
+   responsive.css — Mohamed Benrbeh Portfolio
+   Breakpoints: 1024px · 768px · 480px + prefers-reduced-motion
+   ============================================================ */
+
+
+/* ===================================================
+   LARGE DESKTOP  ≥ 1200px  (baseline in style.css)
+   =================================================== */
+
+/* Nothing overridden here — base styles cover this. */
+
+
+/* ===================================================
+   DESKTOP  992px – 1199px
+   =================================================== */
+
+@media (max-width: 1199px) {
+  .hero-title {
+    font-size: clamp(3.5rem, 7vw, 5.5rem);
+  }
+
+  .about-grid {
+    gap: 4rem;
+  }
+
+  .projects-container {
+    gap: 3rem;
+  }
+
+  .section {
+    padding: 8rem 6% 5rem;
+  }
+}
+
+
+/* ===================================================
+   TABLET / LARGE TABLET  768px – 1024px
+   =================================================== */
+
+@media (max-width: 1024px) {
+  /* ----- HERO ----- */
+  .hero-section .hero-grid,
+  .hero-section > .container,
+  .hero-content-wrapper {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .hero-content {
+    order: 2;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero-visual {
+    order: 1;
+    margin: 0 auto 3rem;
+    width: 100%;
+    max-width: 480px;
+  }
+
+  .hero-title {
+    font-size: clamp(3rem, 8vw, 5rem);
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  /* ----- ABOUT ----- */
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .about-portraits-showcase {
+    margin: 0 auto;
+    max-width: 400px;
+    min-height: 440px;
+  }
+
+  /* ----- SKILLS ----- */
+  .skills-header-main {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .skills-bento-grid {
+    grid-template-columns: repeat(12, 1fr);
+    gap: 1rem;
+  }
+
+  .skill-bento-card--half,
+  .skill-bento-card--third,
+  .skill-bento-card--twothird {
+    grid-column: span 6;
+  }
+
+  .skill-bento-card--full {
+    grid-column: span 12;
+  }
+
+  /* ----- PROJECTS ----- */
+  .projects-grid {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+
+  .project-card,
+  .project-card.featured {
+    grid-column: span 1;
+    padding: 2rem;
+  }
+
+  /* ----- PHILOSOPHY ----- */
+  .philosophy-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+  }
+
+  .philosophy-card {
+    flex: 1 1 280px;
+    max-width: 340px;
+  }
+
+  /* ----- CONTACT ----- */
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  /* ----- GENERAL ----- */
+  .section {
+    padding: 7rem 5% 5rem;
+  }
+
+  .section-title {
+    font-size: clamp(2.2rem, 6vw, 3.5rem);
+  }
+}
+
+
+/* ===================================================
+   MOBILE  ≤ 768px
+   =================================================== */
+
+@media (max-width: 768px) {
+  /* ----- NAVBAR ----- */
+  .navbar .nav-links {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 70%;
+    height: 100vh;
+    background: rgba(9, 9, 15, 0.98);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    transition: right 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    padding: 2rem;
+    z-index: 9999;
+    border-left: 1px solid rgba(139, 92, 246, 0.15);
+  }
+
+  .navbar .nav-links.mobile-open {
+    right: 0;
+  }
+
+  .hamburger {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    z-index: 10000;
+  }
+
+  .hamburger span {
+    width: 24px;
+    height: 2px;
+    background: white;
+    border-radius: 2px;
+    display: block;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+  }
+
+  /* Mobile menu overlay */
+  .nav-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 9998;
+  }
+
+  .nav-overlay.active {
+    display: block;
+  }
+
+  /* ----- HERO ----- */
+  .hero-section {
+    padding-top: 8rem;
+    min-height: auto;
+  }
+
+  .hero-title {
+    font-size: clamp(2.8rem, 10vw, 4.5rem);
+  }
+
+  /* Hide 3D canvas on mobile — save resources */
+  #three-canvas-container {
+    display: none;
+  }
+
+  /* Show photo fallback instead */
+  .hero-image-fallback {
+    display: block;
+  }
+
+  .hero-visual {
+    height: auto;
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .profile-photo-hero {
+    width: 280px;
+    height: 380px;
+    object-fit: cover;
+  }
+
+  /* ----- ABOUT ----- */
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .about-image {
+    text-align: center;
+  }
+
+  .about-image img {
+    max-width: 300px;
+    height: 380px;
+    object-fit: cover;
+    margin: 0 auto;
+    display: block;
+  }
+
+  /* ----- SKILLS ----- */
+  .skills-header-left {
+    gap: 0.85rem;
+  }
+
+  .skills-bento-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .skill-bento-card--half,
+  .skill-bento-card--third,
+  .skill-bento-card--twothird,
+  .skill-bento-card--full {
+    grid-column: span 1;
+    padding: 1.6rem 1.4rem;
+  }
+
+  .skill-bento-top {
+    margin-bottom: 1.5rem;
+  }
+
+  /* ----- PROJECTS ----- */
+  .projects-container,
+  .projects-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .project-card,
+  .project-card.featured {
+    grid-column: span 1;
+    padding: 1.5rem;
+  }
+
+  .modal-content {
+    padding: 1.75rem 1.35rem;
+  }
+
+  /* ----- TIMELINE ----- */
+  .timeline::before {
+    left: 1rem;
+  }
+
+  .timeline-item {
+    padding-left: 3rem;
+  }
+
+  .timeline-dot {
+    left: calc(1rem - 6px);
+  }
+
+  /* ----- PHILOSOPHY ----- */
+  .philosophy-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  /* ----- CONTACT ----- */
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  /* ----- GENERAL ----- */
+  .section {
+    padding: 6rem 4% 4rem;
+  }
+
+  .section-title {
+    font-size: clamp(2rem, 8vw, 3rem);
+  }
+
+  /* Hide custom cursor on touch devices */
+  .cursor-dot,
+  .cursor-ring {
+    display: none;
+  }
+
+  /* ----- MODAL ----- */
+  .modal-content {
+    width: 95%;
+    max-height: 90vh;
+    overflow-y: auto;
+  }
+
+  /* ----- SCROLL PROGRESS ----- */
+  #scroll-progress {
+    height: 2px;
+  }
+}
+
+
+/* ===================================================
+   SMALL MOBILE  ≤ 480px
+   =================================================== */
+
+@media (max-width: 480px) {
+  /* ----- HERO ----- */
+  .hero-title {
+    font-size: 2.5rem;
+  }
+
+  .hero-label {
+    font-size: 0.75rem;
+    letter-spacing: 0.15em;
+  }
+
+  .hero-subtitle {
+    font-size: 0.8rem;
+    letter-spacing: 0.12em;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1rem;
+    width: 100%;
+  }
+
+  .btn {
+    text-align: center;
+    justify-content: center;
+    width: 100%;
+  }
+
+  /* ----- ABOUT STATS ----- */
+  .about-stats {
+    flex-direction: column;
+    gap: 1rem;
+    align-items: center;
+  }
+
+  .stat-item {
+    width: 100%;
+    text-align: center;
+  }
+
+  /* ----- NAV LOGO ----- */
+  .nav-logo {
+    font-size: 1.5rem;
+  }
+
+  /* ----- MODAL ----- */
+  .modal-content {
+    padding: 2rem 1.5rem;
+    border-radius: 12px;
+  }
+
+  /* ----- SECTION HEADER ----- */
+  .section-number {
+    font-size: 5rem;
+  }
+
+  /* ----- TIMELINE ----- */
+  .timeline-content {
+    padding: 1.2rem;
+  }
+
+  .timeline-title {
+    font-size: 1rem;
+  }
+
+  /* ----- PROJECT CARD ----- */
+  .project-number {
+    font-size: 3.5rem;
+  }
+
+  .project-title {
+    font-size: 1.3rem;
+  }
+
+  /* ----- PHILOSOPHY CARDS ----- */
+  .philosophy-card {
+    padding: 1.5rem;
+  }
+
+  /* ----- CONTACT ----- */
+  .contact-links {
+    gap: 1rem;
+  }
+
+  .contact-link {
+    padding: 1rem 1.5rem;
+    font-size: 0.85rem;
+  }
+
+  /* ----- GENERAL ----- */
+  .section {
+    padding: 5rem 4% 3rem;
+  }
+
+  .section-title {
+    font-size: clamp(1.8rem, 9vw, 2.5rem);
+  }
+
+  .profile-photo-hero {
+    width: 220px;
+    height: 300px;
+  }
+
+  .hero-visual {
+    min-height: 320px;
+  }
+
+  /* ----- SKILLS GRID ----- */
+  .skill-card {
+    padding: 1.5rem;
+  }
+}
+
+
+/* ===================================================
+   EXTRA SMALL MOBILE  ≤ 360px
+   =================================================== */
+
+@media (max-width: 360px) {
+  .hero-title {
+    font-size: 2rem;
+  }
+
+  .navbar {
+    padding: 1rem 4%;
+  }
+
+  .btn {
+    padding: 0.75rem 1.2rem;
+    font-size: 0.8rem;
+  }
+}
+
+
+/* ===================================================
+   LANDSCAPE MOBILE
+   =================================================== */
+
+@media (max-width: 768px) and (orientation: landscape) {
+  .hero-section {
+    min-height: auto;
+    padding-top: 6rem;
+    padding-bottom: 3rem;
+  }
+
+  .hero-visual {
+    min-height: 260px;
+  }
+
+  .profile-photo-hero {
+    width: 180px;
+    height: 240px;
+  }
+
+  .navbar .nav-links {
+    gap: 1.2rem;
+    padding: 1rem 2rem;
+    overflow-y: auto;
+  }
+}
+
+
+/* ===================================================
+   PRINT STYLES
+   =================================================== */
+
+@media print {
+  .navbar,
+  #scroll-progress,
+  .cursor-dot,
+  .cursor-ring,
+  .hero-visual,
+  .scroll-hint,
+  .hamburger {
+    display: none !important;
+  }
+
+  .hero-section {
+    padding-top: 2rem;
+  }
+
+  body {
+    background: white;
+    color: black;
+  }
+
+  .section {
+    page-break-inside: avoid;
+  }
+}
+
+
+/* ===================================================
+   PREFERS REDUCED MOTION
+   =================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .reveal,
+  .reveal-left,
+  .reveal-right,
+  .reveal-scale {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+
+  .timeline-item {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .float-animation {
+    animation: none !important;
+  }
+
+  .gradient-animated {
+    animation: none !important;
+    background: linear-gradient(135deg, #8B5CF6, #00E5FF);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .timeline-dot {
+    animation: none !important;
+  }
+
+  .about-image img,
+  .profile-photo-hero {
+    animation: none !important;
+  }
+
+  #scroll-progress {
+    transition: none !important;
+  }
+
+  .hero-title:hover {
+    animation: none !important;
+  }
+}
+
+
+/* ===================================================
+   MULTI-PAGE NAVIGATION DRAWER & GRIDS <= 1120px
+   =================================================== */
+
+@media (max-width: 1120px) {
+  .navbar .nav-links {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: min(320px, 82vw);
+    height: 100vh;
+    background: rgba(9, 9, 15, 0.98);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1.35rem;
+    transition: right 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    padding: 2rem;
+    z-index: 9999;
+    border-left: 1px solid rgba(139, 92, 246, 0.2);
+    overflow-y: auto;
+  }
+
+  .navbar .nav-links.mobile-open {
+    right: 0;
+  }
+
+  .hamburger {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    z-index: 10000;
+  }
+
+  .portal-grid,
+  .cards-grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .cards-grid-2,
+  .cards-grid-3,
+  .portal-grid,
+  .quiz-options {
+    grid-template-columns: 1fr;
+  }
+
+  .iit-testimonial-card,
+  .quiz-question-card {
+    padding: 1.5rem;
+  }
+
+  .page-hero {
+    padding: 7.5rem 5% 2.5rem;
+  }
+}
+
+/* ===================================================
+   PREFERS COLOR SCHEME (future-proof dark-mode hook)
+   =================================================== */
+
+@media (prefers-color-scheme: light) {
+  /* Portfolio is intentionally dark-only;
+     add light-mode overrides here if needed in the future. */
+}

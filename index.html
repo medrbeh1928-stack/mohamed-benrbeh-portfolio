@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Mohamed Benrbeh — Développeur Web, Créateur et Étudiant en 1ère année Génie Informatique à l'IIT Sfax, diplômé en Informatique de Gestion (Business Intelligence) de l'ISAAS Sfax." />
+  <meta name="keywords" content="Mohamed Benrbeh, Portfolio, IIT Sfax, Génie Informatique, Programmation Web, Business Intelligence, ISAAS Sfax" />
+  <meta name="author" content="Mohamed Benrbeh" />
+  <title>Mohamed Benrbeh | Site Web Personnel — Accueil</title>
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <div id="scroll-progress"></div>
+
+  <!-- ========== HEADER & NAVBAR ========== -->
+  <header>
+    <nav id="navbar" class="navbar" aria-label="Navigation principale">
+      <div class="nav-container">
+        <a href="index.html" class="nav-logo-link" aria-label="Accueil Mohamed Benrbeh">
+          <span class="nav-logo">MB</span>
+        </a>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html" class="nav-link active">ACCUEIL</a></li>
+          <li><a href="parcours.html" class="nav-link">PARCOURS</a></li>
+          <li><a href="competences.html" class="nav-link">COMPÉTENCES</a></li>
+          <li><a href="experiences.html" class="nav-link">EXPÉRIENCES</a></li>
+          <li><a href="evenements.html" class="nav-link">ÉVÉNEMENTS</a></li>
+          <li><a href="projets.html" class="nav-link">PROJETS</a></li>
+          <li><a href="passions.html" class="nav-link">PASSIONS</a></li>
+          <li><a href="quiz.html" class="nav-link">QUIZZ</a></li>
+          <li><a href="temoignage-iit.html" class="nav-link">IIT</a></li>
+          <li><a href="contact.html" class="nav-link">CONTACT</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="Ouvrir le menu de navigation" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ========== HERO SECTION ========== -->
+    <section id="home" class="section hero-section">
+      <div class="hero-container">
+        <!-- Left: Content & Succinct Biography -->
+        <div class="hero-content">
+          <div class="hero-avatar-badge">
+            <div class="hero-avatar-frame">
+              <img src="assets/images/profile.jpg" alt="Mohamed Benrbeh" class="hero-avatar-img" />
+              <span class="hero-avatar-status" title="Disponible"></span>
+            </div>
+            <span class="hero-badge-tag">MOHAMED BENRBEH • 1ÈRE ANNÉE GI — IIT</span>
+          </div>
+
+          <p class="hero-label">HELLO, I'M</p>
+          <h1 class="hero-title">
+            <span class="name-line">MOHAMED</span>
+            <span class="name-line">BENRBEH.</span>
+          </h1>
+          <p class="hero-subtitle">DEVELOPER. CREATOR. PROBLEM SOLVER.</p>
+          <p class="hero-description">Je transforme des idées en expériences numériques performantes.</p>
+          <p class="hero-bio">
+            Titulaire d'une Licence en Informatique de Gestion (spécialité Business Intelligence) de l'ISAAS Sfax et actuellement étudiant en 1ère année Génie Informatique à l'IIT, je conçois des applications web modernes, des solutions d'analyse de données et des systèmes intelligents.
+          </p>
+
+          <!-- Live Interactive Scroll Stage Card -->
+          <div class="scroll-story-card" id="scrollStoryCard">
+            <div class="story-card-header">
+              <span class="story-dot"></span>
+              <span class="story-stage-indicator" id="storyStageNum">STAGE 01 / 06</span>
+            </div>
+            <h2 class="story-title" id="storyTitle">Direct Connection</h2>
+            <p class="story-desc" id="storyDesc">Mohamed Benrbeh présente son univers numérique. Faites défiler pour explorer son parcours.</p>
+            <div class="story-pose-tags">
+              <span class="story-tag" id="storyPoseTag">👋 Bienvenue</span>
+            </div>
+          </div>
+
+          <div class="hero-buttons">
+            <a href="projets.html" class="btn btn-primary">EXPLORER MES PROJETS</a>
+            <a href="contact.html" class="btn btn-secondary">ME CONTACTER</a>
+          </div>
+
+          <!-- Social Media Links -->
+          <div class="hero-social-row" aria-label="Réseaux sociaux">
+            <a href="https://www.linkedin.com/in/mohamed-benrbeh-b7b478393/" target="_blank" rel="noopener noreferrer" class="hero-social-pill">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="4" cy="4" r="2" stroke="currentColor" stroke-width="1.5"/></svg>
+              <span>LinkedIn</span>
+            </a>
+            <a href="https://github.com/medrbeh1928-stack" target="_blank" rel="noopener noreferrer" class="hero-social-pill">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>GitHub</span>
+            </a>
+            <a href="mailto:medrbeh1928@gmail.com" class="hero-social-pill">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>Email</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: Visual -->
+        <div class="hero-visual">
+          <div id="three-canvas-container" class="three-background-ambient"></div>
+          <div class="hero-character-showcase">
+            <div class="hero-character-aura"></div>
+            <div class="hero-character-frame">
+              <img src="assets/images/profile.jpg" alt="Portrait de Mohamed Benrbeh" class="hero-character-img" id="heroCharacterImg" />
+              <div class="hero-character-lighting"></div>
+              <div class="hero-character-scanline"></div>
+            </div>
+          </div>
+          <div class="scroll-hint">
+            <div class="scroll-indicator">
+              <span class="scroll-text">SCROLL TO EXPLORE</span>
+              <div class="scroll-line"><div class="scroll-dot"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT SECTION ========== -->
+    <section id="about" class="section about-section">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-number">01</span>
+          <h2 class="section-title">BEHIND THE CODE.</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-portraits-showcase">
+            <div class="portrait-card portrait-card--primary">
+              <div class="portrait-glow"></div>
+              <div class="portrait-frame">
+                <img src="assets/images/portrait-arms-crossed.jpg" alt="Mohamed Benrbeh — Développeur" class="portrait-img" />
+                <div class="portrait-overlay-gradient"></div>
+                <div class="portrait-badge">
+                  <span class="portrait-badge-dot"></span>
+                  <span>BI &amp; SOFTWARE DEV</span>
+                </div>
+              </div>
+              <div class="portrait-caption">
+                <span class="caption-name">Mohamed Benrbeh</span>
+                <span class="caption-role">1ère année GI — IIT Sfax</span>
+              </div>
+            </div>
+
+            <div class="portrait-card portrait-card--secondary">
+              <div class="portrait-frame">
+                <img src="assets/images/portrait-suit-dynamic.jpg" alt="Mohamed Benrbeh — Portrait professionnel" class="portrait-img" />
+                <div class="portrait-overlay-gradient"></div>
+                <div class="portrait-badge portrait-badge--cyan">
+                  <span>PROBLEM SOLVER</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <article class="about-content">
+            <p class="about-label">BIOGRAPHIE SUCCINCTE</p>
+            <h3 class="about-heading">Construire les expériences numériques de demain.</h3>
+            <p class="about-text">
+              Diplômé de l'ISAAS Sfax en Informatique de Gestion avec une spécialisation en Business Intelligence, je poursuis aujourd'hui mon cursus en 1ère année Génie Informatique à l'Institut International de Technologie (IIT).
+            </p>
+            <p class="about-text">
+              Passionné par le développement web, le génie logiciel et l'intelligence artificielle, je conçois des applications complètes alliant ergonomie, architecture propre et analyse de données.
+            </p>
+
+            <div class="about-stats">
+              <div class="stat-item">
+                <span class="stat-number">5+</span>
+                <span class="stat-label">Projets Réalisés</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">10</span>
+                <span class="stat-label">Pages Structurées</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">1</span>
+                <span class="stat-label">Objectif : Excellence</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== EXPLORE SITE PORTALS ========== -->
+    <section id="portals" class="section philosophy-section">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-number">02</span>
+          <h2 class="section-title">EXPLORER LE SITE.</h2>
+        </div>
+
+        <div class="portal-grid">
+          <a href="parcours.html" class="portal-card">
+            <span class="portal-num">01 / PARCOURS</span>
+            <h3 class="portal-title">Parcours Académique</h3>
+            <p class="portal-desc">Diplômes obtenus, formation à l'ISAAS Sfax et cursus actuel en Génie Informatique à l'IIT.</p>
+            <span class="portal-cta">Consulter →</span>
+          </a>
+
+          <a href="competences.html" class="portal-card">
+            <span class="portal-num">02 / COMPÉTENCES</span>
+            <h3 class="portal-title">Compétences Informatiques</h3>
+            <p class="portal-desc">Langages, environnements de développement, SGBD, Business Intelligence et méthodes agiles.</p>
+            <span class="portal-cta">Consulter →</span>
+          </a>
+
+          <a href="experiences.html" class="portal-card">
+            <span class="portal-num">03 / EXPÉRIENCES</span>
+            <h3 class="portal-title">Stages &amp; Expériences</h3>
+            <p class="portal-desc">Projets appliqués et expériences avec lieu, durée et objectif détaillés.</p>
+            <span class="portal-cta">Consulter →</span>
+          </a>
+
+          <a href="evenements.html" class="portal-card">
+            <span class="portal-num">04 / ÉVÉNEMENTS</span>
+            <h3 class="portal-title">Manifestations &amp; Formations</h3>
+            <p class="portal-desc">Participation aux clubs, journées de formation et événements scientifiques.</p>
+            <span class="portal-cta">Consulter →</span>
+          </a>
+
+          <a href="projets.html" class="portal-card">
+            <span class="portal-num">05 / PROJETS &amp; MATIÈRES</span>
+            <h3 class="portal-title">Matières &amp; TP/Projets</h3>
+            <p class="portal-desc">Matières étudiées et galerie complète des 5 projets réalisés avec détails techniques.</p>
+            <span class="portal-cta">Consulter →</span>
+          </a>
+
+          <a href="passions.html" class="portal-card">
+            <span class="portal-num">06 / PASSIONS</span>
+            <h3 class="portal-title">Passions, Sports &amp; Qualités</h3>
+            <p class="portal-desc">Centres d'intérêt, activités sportives et qualités humaines.</p>
+            <span class="portal-cta">Consulter →</span>
+          </a>
+
+          <a href="quiz.html" class="portal-card">
+            <span class="portal-num">07 / QUIZZ INTERACTIF</span>
+            <h3 class="portal-title">Quizz Web &amp; BI (12 Q)</h3>
+            <p class="portal-desc">Testez vos connaissances avec calcul automatique de la note et corrigé complet.</p>
+            <span class="portal-cta">Lancer le Quizz →</span>
+          </a>
+
+          <a href="temoignage-iit.html" class="portal-card">
+            <span class="portal-num">08 / TÉMOIGNAGE IIT</span>
+            <h3 class="portal-title">Témoignage sur l'IIT</h3>
+            <p class="portal-desc">Retour d'expérience personnel sur l'Institut International de Technologie.</p>
+            <span class="portal-cta">Lire →</span>
+          </a>
+
+          <a href="contact.html" class="portal-card">
+            <span class="portal-num">09 / CONTACT</span>
+            <h3 class="portal-title">Me Contacter</h3>
+            <p class="portal-desc">Formulaire de contact HTML validé par JavaScript, LinkedIn, GitHub et Email.</p>
+            <span class="portal-cta">Écrire →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-top">
+        <span class="footer-logo">MB</span>
+        <div class="footer-social">
+          <a href="https://www.linkedin.com/in/mohamed-benrbeh-b7b478393/" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="4" cy="4" r="2" stroke="currentColor" stroke-width="1.5"/></svg>
+          </a>
+          <a href="https://github.com/medrbeh1928-stack" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a href="mailto:medrbeh1928@gmail.com" class="footer-social-link" aria-label="Email">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-divider"></div>
+      <div class="footer-bottom">
+        <p class="footer-copyright">&copy; 2026 Mohamed Benrbeh — Mini-Projet Programmation Web I (IIT, 1ère année GI).</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+  <script src="js/three-scene.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/main.js"></script>
+
+</body>
+</html>

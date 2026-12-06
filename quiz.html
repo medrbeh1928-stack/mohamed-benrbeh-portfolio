@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Quiz de 12 questions sur la programmation web et la Business Intelligence." />
+  <title>Mohamed Benrbeh | Quiz Informatique</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <div id="scroll-progress"></div>
+  <header>
+    <nav id="navbar" class="navbar" aria-label="Navigation principale">
+      <div class="nav-container">
+        <a href="index.html" class="nav-logo-link" aria-label="Accueil Mohamed Benrbeh"><span class="nav-logo">MB</span></a>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html" class="nav-link">ACCUEIL</a></li><li><a href="parcours.html" class="nav-link">PARCOURS</a></li>
+          <li><a href="competences.html" class="nav-link">COMPÉTENCES</a></li><li><a href="experiences.html" class="nav-link">EXPÉRIENCES</a></li>
+          <li><a href="evenements.html" class="nav-link">ÉVÉNEMENTS</a></li><li><a href="projets.html" class="nav-link">PROJETS</a></li>
+          <li><a href="passions.html" class="nav-link">PASSIONS</a></li><li><a href="quiz.html" class="nav-link active">QUIZZ</a></li>
+          <li><a href="temoignage-iit.html" class="nav-link">IIT</a></li><li><a href="contact.html" class="nav-link">CONTACT</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="Ouvrir le menu de navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section class="page-hero"><div class="page-hero-inner">
+      <nav class="page-breadcrumb" aria-label="Fil d’Ariane"><a href="index.html">Accueil</a><span>/</span><span>Quiz</span></nav>
+      <span class="section-number">07 — À VOUS DE JOUER</span><h1 class="section-title">QUIZ WEB &amp; INFORMATIQUE.</h1>
+      <p class="page-hero-lead">12 questions à choix multiples sur HTML, CSS, JavaScript, SQL et Business Intelligence. Répondez à toutes les questions pour découvrir votre score et la correction.</p>
+    </div></section>
+    <section class="section"><div class="section-container">
+      <div class="quiz-wrapper">
+        <form id="quiz-form" class="quiz-form" novalidate>
+          <div id="quiz-questions"></div>
+          <p id="quiz-error" class="form-status error" role="alert" style="display:none"></p>
+          <div class="quiz-actions">
+            <button type="submit" class="btn btn-primary">VALIDER MES RÉPONSES</button>
+            <button type="button" id="quiz-reset" class="btn btn-secondary">RECOMMENCER</button>
+          </div>
+        </form>
+        <section id="quiz-result" class="quiz-result-box" aria-live="polite" aria-labelledby="quiz-result-title">
+          <div class="quiz-score-header"><div><h2 id="quiz-result-title">Votre résultat</h2><p id="quiz-mention"></p></div><p id="quiz-score" class="quiz-score-value"></p></div>
+          <h3>Correction détaillée</h3>
+          <div id="quiz-correction-list" class="quiz-correction-list"></div>
+        </section>
+      </div>
+    </div></section>
+  </main>
+  <footer class="site-footer"><div class="footer-container"><div class="footer-top"><a href="index.html" class="footer-logo" aria-label="Retour à l’accueil">MB</a><div class="footer-social"><a href="mailto:medrbeh1928@gmail.com" class="footer-social-link" aria-label="Envoyer un email">✉</a></div></div><div class="footer-divider"></div><div class="footer-bottom"><p class="footer-copyright">&copy; 2026 Mohamed Benrbeh — Quiz informatique.</p></div></div></footer>
+  <script src="js/navigation.js"></script><script src="js/main.js"></script><script src="js/quiz.js"></script>
+</body>
+</html>

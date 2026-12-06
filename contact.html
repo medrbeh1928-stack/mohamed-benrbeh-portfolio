@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contacter Mohamed Benrbeh par email, LinkedIn ou via le formulaire." />
+  <title>Mohamed Benrbeh | Contact</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <div id="scroll-progress"></div>
+  <header>
+    <nav id="navbar" class="navbar" aria-label="Navigation principale">
+      <div class="nav-container">
+        <a href="index.html" class="nav-logo-link" aria-label="Accueil Mohamed Benrbeh"><span class="nav-logo">MB</span></a>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html" class="nav-link">ACCUEIL</a></li><li><a href="parcours.html" class="nav-link">PARCOURS</a></li>
+          <li><a href="competences.html" class="nav-link">COMPÉTENCES</a></li><li><a href="experiences.html" class="nav-link">EXPÉRIENCES</a></li>
+          <li><a href="evenements.html" class="nav-link">ÉVÉNEMENTS</a></li><li><a href="projets.html" class="nav-link">PROJETS</a></li>
+          <li><a href="passions.html" class="nav-link">PASSIONS</a></li><li><a href="quiz.html" class="nav-link">QUIZZ</a></li>
+          <li><a href="temoignage-iit.html" class="nav-link">IIT</a></li><li><a href="contact.html" class="nav-link active">CONTACT</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="Ouvrir le menu de navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section class="page-hero"><div class="page-hero-inner">
+      <nav class="page-breadcrumb" aria-label="Fil d’Ariane"><a href="index.html">Accueil</a><span>/</span><span>Contact</span></nav>
+      <span class="section-number">09 — PRENONS CONTACT</span><h1 class="section-title">ÉCHANGEONS.</h1>
+      <p class="page-hero-lead">Une question, une idée de collaboration ou simplement envie d’échanger ? Envoyez-moi un message.</p>
+    </div></section>
+    <section class="section contact-section"><div class="section-container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h2>Restons en contact.</h2><p>Vous pouvez m’écrire directement ou me retrouver sur mes réseaux professionnels.</p>
+          <div class="contact-links">
+            <a href="mailto:medrbeh1928@gmail.com" class="contact-link"><span class="contact-link-icon" aria-hidden="true">@</span><span class="contact-link-text"><span class="contact-link-label">Email</span><span class="contact-link-value">medrbeh1928@gmail.com</span></span></a>
+            <a href="https://www.linkedin.com/in/mohamed-benrbeh-b7b478393/" target="_blank" rel="noopener noreferrer" class="contact-link"><span class="contact-link-icon" aria-hidden="true">in</span><span class="contact-link-text"><span class="contact-link-label">LinkedIn</span><span class="contact-link-value">Profil professionnel</span></span></a>
+            <a href="https://github.com/medrbeh1928-stack" target="_blank" rel="noopener noreferrer" class="contact-link"><span class="contact-link-icon" aria-hidden="true">GH</span><span class="contact-link-text"><span class="contact-link-label">GitHub</span><span class="contact-link-value">Mes projets et mon code</span></span></a>
+          </div>
+          <p class="contact-note">Le formulaire prépare un email dans votre application de messagerie. Vous pourrez le relire avant de l’envoyer.</p>
+        </div>
+        <div class="contact-form-wrapper">
+          <h2>Envoyer un message</h2>
+          <form id="contact-form">
+            <div class="form-group"><label for="contact-name">Nom</label><input id="contact-name" name="name" type="text" autocomplete="name" placeholder="Votre nom" required /></div>
+            <div class="form-group"><label for="contact-email">Adresse email</label><input id="contact-email" name="email" type="email" autocomplete="email" placeholder="vous@exemple.com" required /></div>
+            <div class="form-group"><label for="contact-subject">Sujet</label><input id="contact-subject" name="subject" type="text" placeholder="Objet de votre message" required /></div>
+            <div class="form-group"><label for="contact-message">Message</label><textarea id="contact-message" name="message" rows="6" placeholder="Écrivez votre message…" required></textarea></div>
+            <p id="form-status" class="form-status" role="status" aria-live="polite" style="display:none"></p>
+            <button type="submit" class="btn btn-primary">PRÉPARER L’EMAIL</button>
+          </form>
+        </div>
+      </div>
+    </div></section>
+  </main>
+  <footer class="site-footer"><div class="footer-container"><div class="footer-top"><a href="index.html" class="footer-logo" aria-label="Retour à l’accueil">MB</a><div class="footer-social"><a href="mailto:medrbeh1928@gmail.com" class="footer-social-link" aria-label="Envoyer un email">✉</a></div></div><div class="footer-divider"></div><div class="footer-bottom"><p class="footer-copyright">&copy; 2026 Mohamed Benrbeh — Contact.</p></div></div></footer>
+  <script src="js/navigation.js"></script><script src="js/main.js"></script>
+</body>
+</html>
