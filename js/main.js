@@ -11,10 +11,13 @@
     const status = document.getElementById('form-status');
     
     if (!form) return;
+
+    if (new URLSearchParams(window.location.search).get('sent') === '1') {
+      showStatus('success', 'Votre message a été transmis. Lors du premier envoi, confirmez l’adresse depuis l’email de vérification FormSubmit.');
+      window.history.replaceState(null, '', window.location.pathname + window.location.hash);
+    }
     
     form.addEventListener('submit', function(e) {
-      e.preventDefault();
-      
       const nameInput = document.getElementById('contact-name');
       const emailInput = document.getElementById('contact-email');
       const subjectInput = document.getElementById('contact-subject');
@@ -27,27 +30,23 @@
       
       // Validation
       if (!name || !email || !subject || !message) {
+        e.preventDefault();
         showStatus('error', 'Veuillez remplir tous les champs avant de continuer.');
         return;
       }
       
       if (!isValidEmail(email)) {
+        e.preventDefault();
         showStatus('error', 'Veuillez saisir une adresse email valide.');
         return;
       }
       
-      // Build mailto fallback
-      const mailtoLink = 'mailto:medrbeh1928@gmail.com'
-        + '?subject=' + encodeURIComponent('[Portfolio] ' + subject + ' — ' + name)
-        + '&body=' + encodeURIComponent(
-            'Name: ' + name + '\n'
-          + 'Email: ' + email + '\n\n'
-          + 'Message:\n' + message
-        );
-      
-      window.location.href = mailtoLink;
-      showStatus('success', 'Votre application de messagerie va préparer un email. Vérifiez-le puis envoyez-le pour terminer.');
-      form.reset();
+      nameInput.value = name;
+      emailInput.value = email;
+      subjectInput.value = subject;
+      messageInput.value = message;
+      document.getElementById('form-email-subject').value = '[Portfolio] ' + subject + ' — ' + name;
+      document.getElementById('form-reply-to').value = email;
     });
     
     function showStatus(type, msg) {

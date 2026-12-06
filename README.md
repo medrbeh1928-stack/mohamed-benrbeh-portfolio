@@ -86,6 +86,10 @@ npx live-server
 
 The portfolio is published from the `main` branch of [mohamed-benrbeh-portfolio](https://github.com/medrbeh1928-stack/mohamed-benrbeh-portfolio). The GitHub Actions workflow in `.github/workflows/pages.yml` deploys the static site to [GitHub Pages](https://medrbeh1928-stack.github.io/mohamed-benrbeh-portfolio/) whenever changes are pushed to `main`.
 
+### Contact form delivery
+
+The contact form uses FormSubmit to deliver submissions to `medrbeh1928@gmail.com`. Confirm the verification email sent by FormSubmit after the first submission before expecting future messages.
+
 ---
 
 ## 💼 Featured Projects Showcase

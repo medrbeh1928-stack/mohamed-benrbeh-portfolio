@@ -41,17 +41,21 @@
             <a href="https://www.linkedin.com/in/mohamed-benrbeh-b7b478393/" target="_blank" rel="noopener noreferrer" class="contact-link"><span class="contact-link-icon" aria-hidden="true">in</span><span class="contact-link-text"><span class="contact-link-label">LinkedIn</span><span class="contact-link-value">Profil professionnel</span></span></a>
             <a href="https://github.com/medrbeh1928-stack" target="_blank" rel="noopener noreferrer" class="contact-link"><span class="contact-link-icon" aria-hidden="true">GH</span><span class="contact-link-text"><span class="contact-link-label">GitHub</span><span class="contact-link-value">Mes projets et mon code</span></span></a>
           </div>
-          <p class="contact-note">Le formulaire prépare un email dans votre application de messagerie. Vous pourrez le relire avant de l’envoyer.</p>
+          <p class="contact-note">Les messages envoyés avec ce formulaire sont transmis par FormSubmit à mon adresse email. Vous pouvez aussi m’écrire directement.</p>
         </div>
         <div class="contact-form-wrapper">
           <h2>Envoyer un message</h2>
-          <form id="contact-form">
+          <form id="contact-form" action="https://formsubmit.co/medrbeh1928@gmail.com" method="POST">
+            <input type="hidden" id="form-email-subject" name="_subject" value="Nouveau message depuis le portfolio" />
+            <input type="hidden" id="form-reply-to" name="_replyto" value="" />
+            <input type="hidden" name="_next" value="https://medrbeh1928-stack.github.io/mohamed-benrbeh-portfolio/contact.html?sent=1" />
+            <input type="hidden" name="_template" value="table" />
             <div class="form-group"><label for="contact-name">Nom</label><input id="contact-name" name="name" type="text" autocomplete="name" placeholder="Votre nom" required /></div>
             <div class="form-group"><label for="contact-email">Adresse email</label><input id="contact-email" name="email" type="email" autocomplete="email" placeholder="vous@exemple.com" required /></div>
             <div class="form-group"><label for="contact-subject">Sujet</label><input id="contact-subject" name="subject" type="text" placeholder="Objet de votre message" required /></div>
             <div class="form-group"><label for="contact-message">Message</label><textarea id="contact-message" name="message" rows="6" placeholder="Écrivez votre message…" required></textarea></div>
             <p id="form-status" class="form-status" role="status" aria-live="polite" style="display:none"></p>
-            <button type="submit" class="btn btn-primary">PRÉPARER L’EMAIL</button>
+            <button type="submit" class="btn btn-primary">ENVOYER LE MESSAGE</button>
           </form>
         </div>
       </div>
